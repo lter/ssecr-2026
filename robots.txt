@@ -1,1 +1,1 @@
-Sitemap: https://lter.github.io/ssecr/sitemap.xml
+Sitemap: https://lter.github.io/ssecr-2026/sitemap.xml
